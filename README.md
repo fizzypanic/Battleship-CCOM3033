@@ -36,5 +36,5 @@ Referencias utilizadas:
    https://www.geeksforgeeks.org/cpp/cin-get-in-c-with-examples/ <br>
    https://www.geeksforgeeks.org/cpp/how-to-use-cin-fail-method-in-cpp/
 
-4. Para la implementación del logo del juego y de los headers de las demás secciones utilizamos el siguiente website:
+4. Para la implementación del logo del juego y de los headers de las demás secciones utilizamos el siguiente website: <br>
    https://asciigenerators.com/text-to-ascii/
