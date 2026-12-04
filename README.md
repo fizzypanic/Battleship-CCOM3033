@@ -21,6 +21,7 @@ buen funcianamiento son las siguientes:
 3. string:Para cambiar los colores de los strings y para usar variables tipo string.
 4. fstream: Para generar los certificados del ganador como archivo .txt.
 
+
 Referencias utilizadas:
 
 1. Para realizar las matrices consultamos las siguientes foros: <br>
